@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# macOS
+.DS_Store
+
+# Datasets
+datasets/raw/
+datasets/processed/
+
+# Models
+models/checkpoints/
+models/final/
+
+# Results
+results/
+
+# Logs
+logs/
